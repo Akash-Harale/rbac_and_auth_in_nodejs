@@ -1,0 +1,13 @@
+const ROLES = Object.freeze({
+  SUPER_ADMIN: "SUPER_ADMIN",
+  PLATFORM_ADMIN: "PLATFORM_ADMIN",
+  AUDITOR: "AUDITOR",
+
+  ORG_ADMIN: "ORG_ADMIN",
+  MANAGER: "MANAGER",
+  TEAM_LEAD: "TEAM_LEAD",
+  AGENT: "AGENT",
+  VIEWER: "VIEWER",
+});
+
+module.exports = ROLES;
